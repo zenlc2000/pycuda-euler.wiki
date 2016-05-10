@@ -10,3 +10,4 @@ Traversal for De Novo Genome Assembly" http://www.eecs.berkeley.edu/~egeor/sc14_
 
 ### CUDA Occupancy
 * Simple strategy for CUDA optimization on slide 20: http://www.elefantel.com/academia/hpcuj/GPU/pycuda2.pdf
+* Example to dump CUDA properties: https://wiki.tiker.net/PyCuda/Examples/DumpProperties
