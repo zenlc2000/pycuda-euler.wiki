@@ -9,6 +9,7 @@ Traversal for De Novo Genome Assembly" http://www.eecs.berkeley.edu/~egeor/sc14_
 * Academic example assembler: https://github.com/BenLangmead/comp-genomics-class/blob/master/notebooks/CG_deBruijn.ipynb
 
 ### CUDA Threading and Occupancy
+* Thread indexing cheatsheet: http://cs.calvin.edu/courses/cs/374/CUDA/CUDA-Thread-Indexing-Cheatsheet.pdf
 * Intro to CUDA threading: http://users.wfu.edu/choss/CUDA/docs/Lecture%205.pdf
 * Simple strategy for CUDA optimization on slide 20: http://www.elefantel.com/academia/hpcuj/GPU/pycuda2.pdf
 * Example to dump CUDA properties: https://wiki.tiker.net/PyCuda/Examples/DumpProperties
